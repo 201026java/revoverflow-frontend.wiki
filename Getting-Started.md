@@ -1,6 +1,3 @@
-# Getting Started
-Keith Salzman edited this page on Jul 26 · 9 revisions
-***
 1. Follow the revoverflow-backend Getting Started Wiki before proceeding.
 * https://github.com/revaturelabs/revoverflow-backend/wiki#index
 * After finishing the revoverflow-backend Getting Started Wiki, please return here and follow the proceeding steps.
