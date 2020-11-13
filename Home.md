@@ -10,5 +10,5 @@
 * [Prospective Features](https://github.com/201026java/revoverflow-frontend/wiki/Prospective-Features)
 
 
-
+***
 This is the second iteration of RevOverflow.
