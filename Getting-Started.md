@@ -1,7 +1,0 @@
-1. Follow the revoverflow-backend Getting Started Wiki before proceeding.
-* https://github.com/revaturelabs/revoverflow-backend/wiki#index
-* After finishing the revoverflow-backend Getting Started Wiki, please return here and follow the proceeding steps.
-***
-2. Clone the revoverflow-frontend master branch to your local machine.
-3. Navigate to the revoverflow-frontend location on your local machine through a CLI and run "npm install".
-4. Upon Successful installation navigate to http://localhost:3000/ and login with Revature Swag Shop Credentials
