@@ -28,7 +28,7 @@ Currently the login component takes an RSS user's email and password as input an
 # Breadcrumb Bar Component
 The Breadcrumb Bar Component sits below the navbar on all current pages and displays the current path beyond http://localhost:3000/ as a link to itself.
 ***
-#Feed Components
+# Feed Components
 ## 1. Feed Container Component-
 The feed is made up of tabs that set the "view" state of the feed. Depending on the view state the feed will be populated with questions or answers retrieved by one of four remotes. The
 
