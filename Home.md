@@ -1,4 +1,4 @@
-**# Index**
+** # Index **
 * [Getting Started](https://github.com/201026java/revoverflow-frontend/wiki/Getting-Started)
 * [Wireframes](https://github.com/201026java/revoverflow-frontend/wiki/Wireframes)
 * [Components](https://github.com/201026java/revoverflow-frontend/wiki/Components)
