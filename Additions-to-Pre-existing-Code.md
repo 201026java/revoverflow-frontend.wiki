@@ -50,9 +50,9 @@ Changed the baseURL to point to the remote server
 ### question.remote.ts
 Added getFilteredQuestions and getFilteredUnconfirmedQuestions remotes to allow for question filtering 
 
-#__tests__ > reducers
+# __tests__ -> reducers
 ### question.reducer.test.ts
 Added additional fields to the payload to accommodate the addition of filters
 
-#package.json
+# package.json
 Added additional options to the "npm test" script to generate a code coverage report
