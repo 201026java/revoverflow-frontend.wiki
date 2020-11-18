@@ -17,3 +17,4 @@ This is the second iteration of RevOverflow.
 * [New Components](https://github.com/201026java/revoverflow-frontend/wiki/New-Components)
 * [Addition to Pre-existing Code](https://github.com/201026java/revoverflow-frontend/wiki/Additions-to-Pre-existing-Code)
 * [Known Issues and Bugs Sprint 2](https://github.com/201026java/revoverflow-frontend/wiki/Known-Issues-and-Bugs-Sprint-2)
+* [Prospective Features Sprint 2](https://github.com/201026java/revoverflow-frontend/wiki/Prospective-Features-Sprint-2)
