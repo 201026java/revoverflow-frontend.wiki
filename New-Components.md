@@ -8,6 +8,8 @@ Renders only a location drop down menu. Abstracted this out from the filter-drop
 ### locationsList.tsx & questionTypeList.tsx
 These lists serves as items to map to the menu items in the dropdown menu
 
+***
+
 # location-questions & revature-questions
 ### location-questions.component.tsx & revature-questions.component.tsx
 These serve as dedicated pages to show all questions that has been passed through each respective filter
