@@ -12,3 +12,4 @@
 
 ***
 This is the second iteration of RevOverflow.
+* [Goals](https://github.com/201026java/revoverflow-frontend/wiki/2nd-Sprint's-Goals)
